@@ -10,7 +10,7 @@ The application is delivered through an interactive Streamlit interface and cont
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 Clinical trial datasets contain both structured numerical data and unstructured clinical notes.
 
@@ -25,7 +25,7 @@ The result is a modular AI assistant capable of supporting exploratory and regul
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```
 User (Streamlit UI)
@@ -48,7 +48,7 @@ The system separates analytical computation from language generation to maintain
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 Based on the current repository:
 
@@ -96,9 +96,9 @@ The project follows a modular structure separating analytics, AI components, UI,
 
 ---
 
-# 🔍 Key Functional Components
+#  Key Functional Components
 
-## 1️⃣ Issue Detection
+## 1️. Issue Detection
 
 Identifies:
 
@@ -110,7 +110,7 @@ Outputs structured summary metrics suitable for regulatory reporting.
 
 ---
 
-## 2️⃣ Cohort Comparison
+## 2️. Cohort Comparison
 
 Performs cohort-level aggregation:
 
@@ -123,7 +123,7 @@ This enables performance comparison between different trial groups.
 
 ---
 
-## 3️⃣ Dosage Simulation
+## 3️. Dosage Simulation
 
 Simulates outcome projections under dosage adjustments.
 
@@ -133,7 +133,7 @@ The simulation uses simplified assumptions and is intended for exploratory demon
 
 ---
 
-## 4️⃣ GenAI Text Intelligence
+## 4️. GenAI Text Intelligence
 
 Two primary text-generation functions:
 
@@ -149,7 +149,7 @@ The summaries:
 
 ---
 
-## 5️⃣ Agentic AI Layer
+## 5️. Agentic AI Layer
 
 The Clinical Agent:
 
@@ -163,7 +163,7 @@ This allows the system to function as an interactive clinical insights assistant
 
 ---
 
-# 💻 Running the Project Locally
+#  Running the Project Locally
 
 ### 1. Create Virtual Environment
 
@@ -203,7 +203,7 @@ http://localhost:8501
 
 ---
 
-# 🐳 Running with Docker
+#  Running with Docker
 
 ### Build the image
 
@@ -230,7 +230,7 @@ Environment variables are injected at runtime and are not stored inside the cont
 
 ---
 
-# 🧪 Running Tests
+#  Running Tests
 
 Unit tests are included for:
 
@@ -248,12 +248,12 @@ pytest
 
 ---
 
-# ⚠️ Assumptions
+#  Assumptions
 
 * Simulation uses simplified linear assumptions.
 * Doctor note summarization may use sampling to handle token constraints.
 * FDA-style summaries are structured analytical narratives and not official regulatory submissions.
 * LLM temperature is kept low to ensure consistency and reduce variability.
 
----
+
 
