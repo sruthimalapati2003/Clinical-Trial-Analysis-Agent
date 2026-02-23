@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git
+.git
+.gitignore
+
+# Environment variables
+.env
+
+# Not required in container
+Notebooks/
+tests/
+data/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

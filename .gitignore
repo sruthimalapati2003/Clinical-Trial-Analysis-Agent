@@ -1,0 +1,52 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables (VERY IMPORTANT)
+.env
+.env.*
+
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
+docker-compose.override.yml
+
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+
+# Streamlit Cache
+.streamlit/
+
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
